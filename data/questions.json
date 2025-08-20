@@ -1,0 +1,19 @@
+{
+  "title": "Основы JavaScript",
+  "timeLimitSec": 300,
+  "passThreshold": 0.7,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Какой тип данных у значения null?",
+      "options": ["object", "null", "undefined", "number"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q2",
+      "text": "Как объявить константу?",
+      "options": ["let x", "var x", "const x", "static x"],
+      "correctIndex": 2
+    }
+  ]
+}
